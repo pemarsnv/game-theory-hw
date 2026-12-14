@@ -1,0 +1,8 @@
+Matching_1: UNSTABLE
+Blocking Pairs: [(0, 3), (2, 5), (5, 1), (8, 9)]
+
+Matching_2: UNSTABLE
+Blocking Pairs: [(1, 0), (4, 7)]
+
+Matching_3: STABLE
+Blocking Pairs: []
